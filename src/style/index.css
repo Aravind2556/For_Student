@@ -1,0 +1,27 @@
+*{
+    margin-top: 0;
+}
+
+.header{
+   display: flex; 
+   width: 100%;
+   justify-content: space-around;
+   background-color: whitesmoke;
+   height: 100px;
+   align-items: center;
+}
+.logo{
+    font-size: xx-large;
+    font-weight: 600;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.link{
+    display: flex;
+    gap: 20px;
+}
+button{
+   background-color: blue;
+   padding: 5px;
+   width: 100px;
+   border-radius: 10px;
+}
